@@ -1,0 +1,15 @@
+# OS artifacts
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
+
+# Dependencies (none are committed; npx serve is used ad hoc for local dev)
+node_modules/
